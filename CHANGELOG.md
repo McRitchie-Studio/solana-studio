@@ -4,6 +4,8 @@ The format is [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). This pro
 
 ## Unreleased
 
+## v0.13.3 (2026-12-22)
+
 ## v0.13.2 (2026-10-28)
 
 ### Changed
